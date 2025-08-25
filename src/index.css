@@ -1,0 +1,31 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  background-color: #1D2636;
+}
+
+.flashcards div {
+  border: 1px solid #e7e7e7;
+  background-color: #f7f7f7;
+  border-radius: 7px;
+  aspect-ratio: 2 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+div.selected {
+  border: 1px solid #fff;
+  background-color: #dadadabd;
+  color: #fff;
+  font-weight: bold;
+}
